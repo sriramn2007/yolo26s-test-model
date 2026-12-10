@@ -1,0 +1,11 @@
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+train/
+val/
+sauvc_dataset/
+runs/**/predictions/
+runs/**/*.avi
+runs/**/*.mp4
+runs/**/weights/last.pt
